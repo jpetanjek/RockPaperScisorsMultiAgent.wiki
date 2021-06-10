@@ -1,0 +1,6 @@
+Rock, paper, scissors is a social game between two players. 
+The game is played on the principle that  players are given one of the three possible movements (states) at the same time, and with regard to the movement, choose the winner. 
+
+The project task is realized on the principle of building several agents based on the same interface who play the game in the tournament, but each with its own specific behaviors, which they give the chosen movement (rock, scissors or paper). Some of the behaviors of agents may be CopyCat, Loser, Player, AntiCopyCat, AlwaysRock, AlwaysScissors, AlwaysPaper. 
+
+In the beginning the size of the tournament is initialized, ie how many agents it wants to create, and it is randomly there are types of agents with one agent representing the player. Agents are then paired in the tournament, and their behavior is performed, with respect to the selected movements, the tournament decides the winner, and the loser is eliminated from the tournament, this behavior continues until the winner is reached.
